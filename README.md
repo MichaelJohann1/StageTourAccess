@@ -22,11 +22,27 @@ that version.
 3. Extract everything in the zip into that folder. Say yes if Windows asks to merge folders.
 4. Start the game as usual.
 
+On another PC store: find the game folder that holds `UnityPlayer.dll`, extract the mod files there
+and start the game. It may work, but it has not been tested.
+
 The first start after installing takes a minute or two, with no speech. The mod loader is setting
 itself up and needs an internet connection for this one time. Later starts are normal.
 
 Speech goes to your screen reader (NVDA, JAWS and others). Without one it falls back to Windows
 speech.
+
+## First steps
+
+The first time you start the game it shows the Terms of Service. The document is pictures of text, so
+your screen reader can't read it, and the I AGREE button stays locked until you scroll to the end. Hold
+the Down arrow (or Down on your controller) until the mod says "end of document". Then the button
+works.
+
+If pressing Down takes you to the locked I AGREE button instead of scrolling, go back to the document,
+click on it, then scroll down as normal.
+
+Play the game's tutorials before you give up on it. Some of them get complicated, and that's normal.
+Keep practising and it will come. That is what these games are about.
 
 ## Keys
 
