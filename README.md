@@ -47,7 +47,7 @@ Keep practising and it will come. That is what these games are about.
 ## Keys
 
 - F1: help for the screen you are on. A controller's Select or View button does the same.
-- F2: the mod's settings: accessibility presets (Default, Follow the Music, One Ear, Karaoke), cue timing, the held note sound, a volume for each sound, spoken stage events (lighting, moods, sing-alongs), and more. Each setting's description is read after it; turn Read Descriptions off to skip them.
+- F2: the mod's settings: accessibility presets (Default, Follow the Music, One Ear, Karaoke), cue timing, the held note sound, a volume for each sound, spoken stage events (lighting, moods, sing-alongs; they follow the song speed and only your Practice section), and more. Each setting's description is read after it; turn Read Descriptions off to skip them.
 - F3: in a song, the crowd goals.
 
 In the game's menus, Enter selects, 2 goes back and Escape opens your player menu. On a controller,
