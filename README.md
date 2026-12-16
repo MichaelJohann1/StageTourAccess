@@ -47,7 +47,7 @@ Keep practising and it will come. That is what these games are about.
 ## Keys
 
 - F1: help for the screen you are on. A controller's Select or View button does the same.
-- F2: the mod's settings: accessibility presets (Default, Follow the Music, One Ear, Karaoke), cue timing, the held note sound, a volume for each sound, spoken stage events (lighting, moods, sing-alongs; they follow the song speed and only your Practice section), and more. Each setting's description is read after it; turn Read Descriptions off to skip them.
+- F2: the mod's settings: accessibility presets (Default, Follow the Music, One Ear, Karaoke), cue timing, the held note volume, a volume for each sound, spoken stage events (lighting, moods, sing-alongs; they follow the song speed and only your Practice section), and more. Each setting's description is read after it; turn Read Descriptions off to skip them.
 - F3: in a song, the crowd goals.
 
 In the game's menus, Enter selects, 2 goes back and Escape opens your player menu. On a controller,
@@ -59,14 +59,18 @@ Delete `winhttp.dll` from the game folder. That turns the mod off. To remove it 
 delete the `BepInEx` and `dotnet` folders, `doorstop_config.ini`, `.doorstop_version`,
 `UniversalSpeech.dll` and `nvdaControllerClient.dll`.
 
-The mod's settings are in `BepInEx\config\com.michael.stagetour.access.cfg`.
+The mod's settings are in `BepInEx\config\StageTourAccess.cfg`.
 
 ## Getting help
 
 If something doesn't work, or you're stuck, join [this Discord server](https://discord.gg/V8tvAN84Mr)
-and ask there.
+and post in the stage-tour-access-support channel.
 
 You must attach the mod's log to your message. Without it, it is very difficult to help you.
+
+This support is for the mod. If your question is about the game itself and Google or your AI
+assistant of choice could easily answer it, I will most likely not help you with it, unless it is
+directly related to the mod.
 
 ### Where the logs are
 
@@ -80,7 +84,7 @@ games. Each file is named after the date and time the game started, year first:
 2. Open the `StageTourAccess logs` folder.
 3. Send the file whose date and time match the game where it happened. The newest file is the last
    game you played.
-4. Attach the file to your message (the plus button next to the message box, or drag the file in),
+4. Attach the file to your message in the stage-tour-access-support channel (the plus button next to the message box, or drag the file in),
    and say what you were doing and what went wrong.
 
 ## Licence
