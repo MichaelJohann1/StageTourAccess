@@ -16,7 +16,8 @@ code. The changelog, the licence and the third-party licences come in the releas
 StageTourAccess has only been tested with the Steam version of Stage Tour, and these steps are for
 that version.
 
-1. Download `StageTourAccess-<version>.zip` from the latest release.
+1. Download `StageTourAccess-<version>.zip` from the
+   [latest release](https://github.com/MichaelJohann1/StageTourAccess/releases/latest).
 2. Open the game folder: in Steam, right-click Stage Tour in your library, choose Manage, then Browse
    local files. It is the folder with `StageTour.exe` in it.
 3. Extract everything in the zip into that folder. Say yes if Windows asks to merge folders.
