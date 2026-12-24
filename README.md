@@ -54,6 +54,12 @@ Keep practising and it will come. That is what these games are about.
 In the game's menus, Enter selects, 2 goes back and Escape opens your player menu. On a controller,
 the game's own buttons work as usual.
 
+## Friend codes
+
+In Friends, choose Add Friend and select the code box. Up and Down choose a digit, and Enter or A adds
+it. Backspace, or X on Xbox, erases the last digit. You can also type the number keys or paste a code
+with Ctrl+V. After 8 digits you land on Send Friend Request, which reads the whole code first.
+
 ## Uninstalling
 
 Delete `winhttp.dll` from the game folder. That turns the mod off. To remove it completely, also
