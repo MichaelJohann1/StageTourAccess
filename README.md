@@ -64,7 +64,7 @@ The mod's settings are in `BepInEx\config\StageTourAccess.cfg`.
 
 ## Getting help
 
-If something doesn't work, or you're stuck, join [this Discord server](https://discord.gg/V8tvAN84Mr)
+If something doesn't work, or you're stuck, join [this Discord server](https://discord.gg/p3PZwVSJVu)
 and post in the stage-tour-access-support channel.
 
 You must attach the mod's log to your message. Without it, it is very difficult to help you.
